@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-11-29: [Setsubun teaching video — next episode script review](japan-setsubun-video-planning.md). Entry-band script prepared privately; proposed Starter / Level 1 starting point, story and keyframes await review. Existing completed videos remain unchanged.
+2026-11-29: [Setsubun teaching video — keyframe review](japan-setsubun-video-planning.md). Starter / Level 1 shared episode and script accepted; six keyframes prepared privately and awaiting visual review. Existing completed videos remain unchanged.
 
 ## 2026-11-10 — Five video-led themes
 

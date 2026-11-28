@@ -1,6 +1,12 @@
 # Japan Journey — Setsubun teaching video planning
 
-## 2026-11-29 status
+## 2026-11-29 progression: script accepted, keyframes under review
+
+The user now explicitly adopts the proposed episode for Starter and Level 1. The script/group gate is complete. Six candidate keyframes have been prepared privately: the established children in Japan, the Yuzu grandmother, her friendly oni mask, roasted beans, a bean-scattering action insert, and the children in Taiwan. Three earlier wardrobe drafts are preserved but not selected. Original still-image resolution is 1672 × 941; this is not a completed video.
+
+The assistant checked the selected stills and an overview sheet. User visual approval is pending. After that approval, continue the remaining shot preparation and VideoExpress lip-sync/motion work. No new voices, playable video or publication were produced in this stage. Full images and prompts remain private.
+
+## Previous script-review status (historical)
 
 The user requested the next video and explicitly selected the Japan teaching-video series. Shared handoff confirms the three Yuzu Bath videos and the three remade Japan-location videos are complete. Setsubun is the next pending topic.
 
