@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-11-29: [Setsubun teaching video — keyframe review](japan-setsubun-video-planning.md). Starter / Level 1 shared episode and script accepted; six keyframes prepared privately and awaiting visual review. Existing completed videos remain unchanged.
+2026-11-29: [Setsubun teaching video — complete private review draft](japan-setsubun-video-planning.md). Starter / Level 1 story, six keyframes and two-shot bean-scattering approach approved. The 118.7-second draft uses 35 distinct picture sources, each contributing at most four seconds. A 1080p master and 720p review copy are prepared privately; frame-sampling, source-use and audio-timing checks are complete. Continuous-motion, listening and final review remain pending; no public release.
 
 ## 2026-11-10 — Five video-led themes
 

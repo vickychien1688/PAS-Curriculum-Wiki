@@ -1,6 +1,14 @@
 # Japan Journey — Setsubun teaching video planning
 
-## 2026-11-29 progression: script accepted, keyframes under review
+## 2026-11-29 production: complete private review draft
+
+Starter / Level 1 share the approved story and six approved keyframes. The grandmother wears the established navy-blue kimono and ivory apron throughout indoor scenes. Each newly generated source contributes at most four seconds in total; the complete edit uses 35 distinct picture sources. No looping, deliberate extended freeze frames or slowing is used to fill time. Complete speech takes priority.
+
+The user approved the two-shot bean-scattering approach: preparing the beans, then landing outside, with two independent three-second sources. The full private review draft is now 118.7 seconds, including the existing approved brand ending. Both a 1080p master and a smaller 720p review copy are prepared. All source-usage checks and complete decoding passed. The assistant inspected 237 half-second picture samples and 35 cut-boundary frame pairs; waveform checks confirmed retained dialogue timing. These checks do not substitute for continuous-motion viewing, listening, pronunciation or perceived lip-sync review, which remain pending. Full-episode approval and public release have not been given.
+
+At the user’s request, four Gemini attempts were made: one completed action take was rejected as unnatural, and three requests failed because the service was at capacity. This does not establish superiority of either service. The approved alternative uses VideoExpress sources. Full prompts, footage, voices, production files and rejection records remain private.
+
+## Earlier keyframe-review status (historical)
 
 The user now explicitly adopts the proposed episode for Starter and Level 1. The script/group gate is complete. Six candidate keyframes have been prepared privately: the established children in Japan, the Yuzu grandmother, her friendly oni mask, roasted beans, a bean-scattering action insert, and the children in Taiwan. Three earlier wardrobe drafts are preserved but not selected. Original still-image resolution is 1672 × 941; this is not a completed video.
 
@@ -22,7 +30,7 @@ A complete revised entry-band script is prepared privately: 15 sections, approxi
 
 ## Next step
 
-Review the proposed Starter / Level 1 story and language presentation with the user. After acceptance, prepare the keyframe contact sheet. Voice quality, full-video review and any publication remain later decisions. This status update does not authorize public release of a new video or audio.
+Present the complete playable draft for continuous-motion and listening review, then revise identified shots. Script/group, keyframes and the two-shot action approach are already approved and do not require repeated confirmation. Final voice quality, complete-video approval and any publication remain pending. This status update does not authorize public release of new media.
 
 ## Reference sources
 
