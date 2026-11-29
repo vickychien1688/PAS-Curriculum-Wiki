@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-11-29 new story draft after cultural research
+
+The user explicitly requested a new, engaging Starter / Level One script grounded in actual Setsubun culture, with story discussion preceding video decisions. A complete private v5 draft now uses a household bean-scattering observance and playful family role-play. Seasonal context, warding off misfortune, welcoming fortune, wishes for health and a brief Taiwan Lunar New Year comparison are retained. Original comedy is explicitly distinguished from customary ritual. Dialogue units use one to four words; this length check is not proof of comprehension or approval.
+
+v5 is ready for story discussion and is not approved. No shot plan, runtime, generated artwork, audio or video has been made for it. The original characters, grandmother's blue kimono, two-shot bean action and three-to-four-second generated-source use limit remain in force. v01 remains rejected, v3 withdrawn and v4 not adopted. Full drafts and editorial records stay private.
+
 ## 2026-11-29 research first: understand the festival before another script
 
 The user requested research into what Setsubun actually is after questioning the previous scripts' cultural meaning and child-oriented framing. Research now distinguishes seasonal and historical background, household participation, nursery teaching adaptations, public temple observances and local variations. Family role-play and bean scattering are documented contemporary practices. A nursery's framing of oni as undesirable habits does not establish a universal historical meaning. Prayers for health and fortune should be presented as cultural wishes. Dates follow the eve of Risshun, not a fixed February 3 rule.

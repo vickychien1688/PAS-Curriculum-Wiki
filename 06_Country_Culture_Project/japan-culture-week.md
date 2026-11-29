@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-11-29: [Setsubun teaching video — research before the next script](japan-setsubun-video-planning.md). The user requested a factual account of the festival before another creative direction. Research covers history, household practices, nursery adaptations and temple observances. v01 is rejected, v3 withdrawn, and v4 unapproved and not adopted; discuss the research before selecting a new story. No new media was made.
+2026-11-29: [Setsubun teaching video — new story after cultural research](japan-setsubun-video-planning.md). The user requested a new Starter / Level One story based on the researched festival. A complete private v5 household story and short dialogue draft is ready for discussion, with cultural practices and original comedy clearly distinguished. It is unapproved; story decisions precede video production. No new media was made.
 
 ## 2026-11-10 — Five video-led themes
 
