@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-11-29: [Setsubun teaching video — cultural correction](japan-setsubun-video-planning.md). After v01 was rejected as boring, the user questioned v3's cultural meaning. The assistant withdrew that direction, checked official sources and prepared a private v4 story centered on warding off misfortune, welcoming fortune and family blessings. The new story remains unapproved; discussion precedes production. No new media was made.
+2026-11-29: [Setsubun teaching video — research before the next script](japan-setsubun-video-planning.md). The user requested a factual account of the festival before another creative direction. Research covers history, household practices, nursery adaptations and temple observances. v01 is rejected, v3 withdrawn, and v4 unapproved and not adopted; discuss the research before selecting a new story. No new media was made.
 
 ## 2026-11-10 — Five video-led themes
 

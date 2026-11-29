@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-11-29 research first: understand the festival before another script
+
+The user requested research into what Setsubun actually is after questioning the previous scripts' cultural meaning and child-oriented framing. Research now distinguishes seasonal and historical background, household participation, nursery teaching adaptations, public temple observances and local variations. Family role-play and bean scattering are documented contemporary practices. A nursery's framing of oni as undesirable habits does not establish a universal historical meaning. Prayers for health and fortune should be presented as cultural wishes. Dates follow the eve of Risshun, not a fixed February 3 rule.
+
+The private research brief and source ledger are complete. v01 remains rejected, v3 remains withdrawn, and v4 is unapproved and has not been adopted. Discuss the researched culture before selecting another story; no v5, shot plan, generated media or release was made. Existing grade pairing, characters, blue kimono, two-shot bean action and three-to-four-second generated-source use limit remain in force.
+
 ## 2026-11-29 cultural correction: v3 withdrawn, v4 for discussion
 
 The user questioned whether v3 conveyed Setsubun's actual cultural meaning. The assistant withdrew its mask-based entry rule and chore-avoidance plot after checking official Japanese sources. Family members acting as oni is a documented custom; the story must keep the seasonal ritual's purposes of warding off evil/misfortune and welcoming fortune central. Family well-being is a wish, not a guaranteed outcome. The new private v4 draft places family participation and blessings at the center; character humor is explicitly fictional and creates no new ritual rules. It is unapproved. Story and cultural discussion continue before any production decisions; no new media was made.
