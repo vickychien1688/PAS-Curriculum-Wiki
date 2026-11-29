@@ -1,6 +1,10 @@
 # Japan Journey — Setsubun teaching video planning
 
-## 2026-11-29 production: complete private review draft
+## 2026-11-29 review: story rejected; script rewrite first
+
+After viewing v01, the user rejected the overall story as boring and explicitly requested a rewritten, engaging script before deciding how to produce it. A complete private v3 story and dialogue draft is prepared, giving the main character a goal, consequences, attempts and a comic payoff. It remains unapproved. The current stage is story discussion only; no new media or implementation plan was produced. The existing grade pairing, character designs, blue kimono, two-shot bean-scattering preference and four-second source-use limit remain in force. Earlier script approval does not approve the new story. v01 is preserved as a rejected story version, not a candidate awaiting only audio or motion approval.
+
+## Earlier 2026-11-29 production status (historical)
 
 Starter / Level 1 share the approved story and six approved keyframes. The grandmother wears the established navy-blue kimono and ivory apron throughout indoor scenes. Each newly generated source contributes at most four seconds in total; the complete edit uses 35 distinct picture sources. No looping, deliberate extended freeze frames or slowing is used to fill time. Complete speech takes priority.
 
