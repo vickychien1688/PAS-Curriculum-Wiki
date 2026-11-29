@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-11-30 bean-scattering interaction and a tangible treat
+
+The user found v5's cat imitation forced and requested humor arising from the bean-scattering interaction. The new private v6 story removes that device and uses playful family reactions during mamemaki. The user also clarified that Starter / Level One lessons should include a small treat or tangible experience to help children remember the topic.
+
+The draft proposes a child-size cooked-filling sushi portion connected to Setsubun's ehomaki food custom, plus a small Good luck card. Cut portions and the card are explicitly classroom adaptations; the whole-roll auspicious-direction custom is described separately. The treat is shared with all participants, not conditioned on throwing accuracy or answering correctly. Specific food and card choices remain unapproved. The revised story is ready for discussion; no shot plan, media, purchases, printing or publication was made. Existing characters, wardrobe and generated-source length constraints remain in force.
+
 ## 2026-11-29 new story draft after cultural research
 
 The user explicitly requested a new, engaging Starter / Level One script grounded in actual Setsubun culture, with story discussion preceding video decisions. A complete private v5 draft now uses a household bean-scattering observance and playful family role-play. Seasonal context, warding off misfortune, welcoming fortune, wishes for health and a brief Taiwan Lunar New Year comparison are retained. Original comedy is explicitly distinguished from customary ritual. Dialogue units use one to four words; this length check is not proof of comprehension or approval.

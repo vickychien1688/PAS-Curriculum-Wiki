@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-11-29: [Setsubun teaching video — new story after cultural research](japan-setsubun-video-planning.md). The user requested a new Starter / Level One story based on the researched festival. A complete private v5 household story and short dialogue draft is ready for discussion, with cultural practices and original comedy clearly distinguished. It is unapproved; story decisions precede video production. No new media was made.
+2026-11-30: [Setsubun teaching video — revised interaction and treat](japan-setsubun-video-planning.md). The user requested natural bean-scattering humor and a small treat or tangible memory aid for Starter / Level One. Private v6 now includes a proposed child-size sushi treat tied to ehomaki, with classroom adaptations clearly identified. Story and treat choices await discussion; no new media or classroom materials have been produced.
 
 ## 2026-11-10 — Five video-led themes
 
