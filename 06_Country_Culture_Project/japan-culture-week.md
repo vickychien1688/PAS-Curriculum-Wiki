@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-11-30: [Setsubun teaching video — revised interaction and treat](japan-setsubun-video-planning.md). The user requested natural bean-scattering humor and a small treat or tangible memory aid for Starter / Level One. Private v6 now includes a proposed child-size sushi treat tied to ehomaki, with classroom adaptations clearly identified. Story and treat choices await discussion; no new media or classroom materials have been produced.
+2026-11-30: [Setsubun teaching video — v6 approved and storyboard prepared](japan-setsubun-video-planning.md). The user approved the story and small sushi treat. A 43-source storyboard preserves all 48 dialogue units, three-to-four-second source use, two-shot bean action and explicit continuity. New media and motion/audio validation have not started; the optional card is outside the current scope.
 
 ## 2026-11-10 — Five video-led themes
 
