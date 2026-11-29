@@ -1,6 +1,10 @@
 # Japan Journey — Setsubun teaching video planning
 
-## 2026-11-29 review: story rejected; script rewrite first
+## 2026-11-29 cultural correction: v3 withdrawn, v4 for discussion
+
+The user questioned whether v3 conveyed Setsubun's actual cultural meaning. The assistant withdrew its mask-based entry rule and chore-avoidance plot after checking official Japanese sources. Family members acting as oni is a documented custom; the story must keep the seasonal ritual's purposes of warding off evil/misfortune and welcoming fortune central. Family well-being is a wish, not a guaranteed outcome. The new private v4 draft places family participation and blessings at the center; character humor is explicitly fictional and creates no new ritual rules. It is unapproved. Story and cultural discussion continue before any production decisions; no new media was made.
+
+## Earlier 2026-11-29 story-rewrite status (historical)
 
 After viewing v01, the user rejected the overall story as boring and explicitly requested a rewritten, engaging script before deciding how to produce it. A complete private v3 story and dialogue draft is prepared, giving the main character a goal, consequences, attempts and a comic payoff. It remains unapproved. The current stage is story discussion only; no new media or implementation plan was produced. The existing grade pairing, character designs, blue kimono, two-shot bean-scattering preference and four-second source-use limit remain in force. Earlier script approval does not approve the new story. v01 is preserved as a rejected story version, not a candidate awaiting only audio or motion approval.
 
