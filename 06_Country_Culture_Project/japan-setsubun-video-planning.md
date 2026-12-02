@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-02 story accepted; added keyframes ready for review
+
+The user accepted the revised v7 story. Small sushi portions, established characters and wardrobe, the two-shot bean-scattering method and three-to-four-second generated-source use limit remain confirmed. Nine added private keyframes now cover the doorway interaction, dining setup, child-hand preparation and consistent exterior landing states. One obscured-bean draft was superseded during visual inspection.
+
+These are inspected still images, not completed video. The added keyframes await the image-stage review; prior approved character references remain valid. After that review, derive remaining technical states from the same masters and continue VideoExpress production. No v7 video, audio or publication has occurred. Full artwork, prompts, scripts and QA stay private.
+
 ## 2026-12-02 intuitive interaction revision; sushi treat retained
 
 The user rejected the early-retreat timing joke as hard for children to understand and requested natural bean-scattering interaction. The revised private v7 draft replaces timing and bean-count jokes with a visibly connected family interaction. Previously confirmed cultural content, original characters, the grandmother's blue kimono and small sushi portions remain in scope; the optional card remains excluded.

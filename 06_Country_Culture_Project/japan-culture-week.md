@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-12-02: [Setsubun teaching video — v7 interaction revision](japan-setsubun-video-planning.md). The user requested a more intuitive bean-scattering interaction; the existing cultural content and small sushi treat remain confirmed. A revised private script and 40-source storyboard are ready for review. Each generated source remains limited to three to four seconds; no new media has been generated.
+2026-12-02: [Setsubun teaching video — v7 story accepted and keyframes prepared](japan-setsubun-video-planning.md). Nine added keyframes are ready for image-stage review. The original characters, blue kimono, small sushi treat and three-to-four-second source-use limit remain confirmed; no new v7 video or audio has been generated.
 
 ## 2026-11-10 — Five video-led themes
 
