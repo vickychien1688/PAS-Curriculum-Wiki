@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-12-03: [Setsubun teaching video — trial rejected for interest; story revision proposed](japan-setsubun-video-planning.md). The user found the private trial boring. A new story proposal awaits discussion; no further media was generated. The cultural framing, small sushi treat and existing production limits remain confirmed.
+2026-12-03: [Setsubun teaching video — complete revised script awaiting story review](japan-setsubun-video-planning.md). The user requested the full story before further production. Private v8.1 is prepared; interest and script acceptance remain pending. No new storyboard or media was produced. Cultural content, the small sushi treat and existing production limits remain confirmed.
 
 ## 2026-11-10 — Five video-led themes
 

@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-03 complete story script prepared; production not authorized
+
+The user requested the complete revised story for review before deciding whether it is interesting enough to make into video. Private v8.1 now contains the full narrative and short character dialogue, retaining the calendar context, bean-scattering customs and meaning, family well-being, Taiwan New Year wishes and the distinction between traditional ehomaki and small classroom portions. The humorous character interaction remains explicitly original fiction.
+
+Dialogue-length and cultural-boundary checks are recorded privately. Story interest and the completed script are not approved. No storyboard or new media was produced; the prior trial remains rejected. The next step is user discussion of the full script, with all existing production constraints preserved.
+
 ## 2026-12-03 trial rejected for interest; story revision proposed
 
 The user found the private interaction trial boring. It is now marked rejected for interest, and the prior trial authorization must not be treated as acceptance of its pacing or story. A new private v8 story proposal adds a clear character goal and a visual callback involving the already approved small sushi treat. The new direction is unapproved; no further media was generated in this revision.
