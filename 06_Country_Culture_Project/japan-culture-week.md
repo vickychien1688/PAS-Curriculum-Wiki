@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-11-30: [Setsubun teaching video — v6 approved and storyboard prepared](japan-setsubun-video-planning.md). The user approved the story and small sushi treat. A 43-source storyboard preserves all 48 dialogue units, three-to-four-second source use, two-shot bean action and explicit continuity. New media and motion/audio validation have not started; the optional card is outside the current scope.
+2026-12-02: [Setsubun teaching video — v7 interaction revision](japan-setsubun-video-planning.md). The user requested a more intuitive bean-scattering interaction; the existing cultural content and small sushi treat remain confirmed. A revised private script and 40-source storyboard are ready for review. Each generated source remains limited to three to four seconds; no new media has been generated.
 
 ## 2026-11-10 — Five video-led themes
 

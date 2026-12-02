@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-02 intuitive interaction revision; sushi treat retained
+
+The user rejected the early-retreat timing joke as hard for children to understand and requested natural bean-scattering interaction. The revised private v7 draft replaces timing and bean-count jokes with a visibly connected family interaction. Previously confirmed cultural content, original characters, the grandmother's blue kimono and small sushi portions remain in scope; the optional card remains excluded.
+
+The revised storyboard plans 40 unique generated sources used once for three to four seconds each, with preparation-to-landing cuts, reactions following the bean landing and consistent doorway positions. All 43 revised dialogue units map exactly to the plan. These are text and timing checks only: the new interaction awaits user review and no new media or audiovisual fluency validation has been performed. Prior v6 files remain historical; its superseded gag is not the active production instruction. Full script and shot details remain private.
+
 ## 2026-11-30 v6 and sushi treat approved; storyboard prepared
 
 The user approved v6 and selected small sushi portions as the treat, then requested a storyboard with each generated source limited to three to four seconds and natural, fluent bean-scattering action. The optional card is not in the current scope. A complete private plan now maps all 48 approved dialogue units to 43 distinct generated-video sources, each used once for three to four seconds. Planned story time is 140.5 seconds plus the existing 6.100-second brand ending; durations remain estimates before recorded dialogue.
