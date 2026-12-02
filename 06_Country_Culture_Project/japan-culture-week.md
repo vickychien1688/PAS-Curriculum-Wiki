@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-12-03: [Setsubun teaching video — interaction trial ready for review](japan-setsubun-video-planning.md). The authorized private trial runs 19.73 seconds; unique sources are used once for at most 3.25 seconds. Fun and final audiovisual acceptance await review. The small sushi treat remains in the full story; no full episode or publication is complete.
+2026-12-03: [Setsubun teaching video — trial rejected for interest; story revision proposed](japan-setsubun-video-planning.md). The user found the private trial boring. A new story proposal awaits discussion; no further media was generated. The cultural framing, small sushi treat and existing production limits remain confirmed.
 
 ## 2026-11-10 — Five video-led themes
 

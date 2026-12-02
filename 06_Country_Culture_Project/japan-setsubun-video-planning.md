@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-03 trial rejected for interest; story revision proposed
+
+The user found the private interaction trial boring. It is now marked rejected for interest, and the prior trial authorization must not be treated as acceptance of its pacing or story. A new private v8 story proposal adds a clear character goal and a visual callback involving the already approved small sushi treat. The new direction is unapproved; no further media was generated in this revision.
+
+The established characters, wardrobe, Starter / Level One scope, accurate cultural framing, sushi classroom adaptation and maximum four-second use per generated source remain unchanged. Original interactions are distinguished from Setsubun customs. Full story drafts and rejection evidence remain private; the next step is to discuss the concrete story before production.
+
 ## 2026-12-03 interaction trial ready for review
 
 The user authorized a trial after expressing concern about interest. A private 19.73-second, 24fps preview is now complete, assembled from nine unique generated picture sources and five distinct voice sources. Every source is used once at native speed, with a maximum use of 3.25 seconds. Shorter reaction and landing inserts remove waiting while respecting the four-second upper limit. The full story's small sushi treat remains confirmed and is outside this interaction-only preview.
