@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-03 interaction trial ready for review
+
+The user authorized a trial after expressing concern about interest. A private 19.73-second, 24fps preview is now complete, assembled from nine unique generated picture sources and five distinct voice sources. Every source is used once at native speed, with a maximum use of 3.25 seconds. Shorter reaction and landing inserts remove waiting while respecting the four-second upper limit. The full story's small sushi treat remains confirmed and is outside this interaction-only preview.
+
+Source and final sampled frames, all eight cut boundaries, file decoding, hashes, source intervals and dialogue transcription have been checked. Continuous human audiovisual review, interest and final acceptance remain pending. No full episode or publication has been completed. One rejected hand-motion take and one provider generation failure were retained privately; full media, dialogue, prompts and production files remain private.
+
 ## 2026-12-02 story accepted; added keyframes ready for review
 
 The user accepted the revised v7 story. Small sushi portions, established characters and wardrobe, the two-shot bean-scattering method and three-to-four-second generated-source use limit remain confirmed. Nine added private keyframes now cover the doorway interaction, dining setup, child-hand preparation and consistent exterior landing states. One obscured-bean draft was superseded during visual inspection.

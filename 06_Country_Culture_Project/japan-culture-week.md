@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-12-02: [Setsubun teaching video — v7 story accepted and keyframes prepared](japan-setsubun-video-planning.md). Nine added keyframes are ready for image-stage review. The original characters, blue kimono, small sushi treat and three-to-four-second source-use limit remain confirmed; no new v7 video or audio has been generated.
+2026-12-03: [Setsubun teaching video — interaction trial ready for review](japan-setsubun-video-planning.md). The authorized private trial runs 19.73 seconds; unique sources are used once for at most 3.25 seconds. Fun and final audiovisual acceptance await review. The small sushi treat remains in the full story; no full episode or publication is complete.
 
 ## 2026-11-10 — Five video-led themes
 
