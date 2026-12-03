@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-03 script accepted; storyboard prepared without generation
+
+The user accepted the complete v8.1 script and requested a storyboard, explicitly withholding video generation. The private plan contains 49 unique picture sources and maps all 49 dialogue units once in order. The story is estimated at 136.25 seconds, plus an optional existing 6.1-second brand ending. Every new generated source is planned for one use totaling at most four seconds; short action inserts may be shorter than three seconds.
+
+The plan specifies source start/end states, camera direction, hand-to-landing continuity, reactions after the bean impacts, mask transitions and food continuity. Separate voice-carrier use is also capped at four seconds, including uninterrupted audio across adjacent shots. Structural planning checks passed; no new media, actual motion or lipsync validation has occurred. Storyboard review is pending. The approved cultural framing, small sushi portions, characters and wardrobe remain unchanged; complete teaching and production materials remain private.
+
 ## 2026-12-03 complete story script prepared; production not authorized
 
 The user requested the complete revised story for review before deciding whether it is interesting enough to make into video. Private v8.1 now contains the full narrative and short character dialogue, retaining the calendar context, bean-scattering customs and meaning, family well-being, Taiwan New Year wishes and the distinction between traditional ehomaki and small classroom portions. The humorous character interaction remains explicitly original fiction.
