@@ -1,6 +1,6 @@
 # Japan Culture Week — current planning scope
 
-2026-12-03: [Setsubun teaching video — v8.1 script accepted; storyboard ready for review](japan-setsubun-video-planning.md). A private 49-source storyboard is prepared, with each generated source used once for at most four seconds. The user explicitly requested no video generation yet. No new media was created; actual audiovisual continuity remains untested.
+2026-12-03: [Setsubun teaching video — four static storyboard sheets generated](japan-setsubun-video-planning.md). The approved story now has a private visual overview; the 49-shot plan and four-second source limit remain. Bean landing positions still need precise continuity correction before production. Visual review is pending; no new video or audio was generated.
 
 ## 2026-11-10 — Five video-led themes
 

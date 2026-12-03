@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-03 static visual storyboard generated
+
+In response to the image-storyboard clarification, the user authorized generation. Four private static sheets now summarize the approved story in 24 panels while the underlying 49-shot plan remains unchanged. No video or audio was generated. The established cast, wardrobe, cultural scope and small sushi portions are retained.
+
+Visual inspection caught premature empty plates, now corrected, and inconsistent bean positions between two landing panels. The latter remains unresolved; an extra-bean revision was rejected. The scattering sheet is only a conceptual editing illustration, not production-ready continuity artwork. Image review and actual motion validation remain pending. All full artwork, prompts, rejected variants and QA remain private; generated-video source use stays capped at four seconds.
+
 ## 2026-12-03 script accepted; storyboard prepared without generation
 
 The user accepted the complete v8.1 script and requested a storyboard, explicitly withholding video generation. The private plan contains 49 unique picture sources and maps all 49 dialogue units once in order. The story is estimated at 136.25 seconds, plus an optional existing 6.1-second brand ending. Every new generated source is planned for one use totaling at most four seconds; short action inserts may be shorter than three seconds.
