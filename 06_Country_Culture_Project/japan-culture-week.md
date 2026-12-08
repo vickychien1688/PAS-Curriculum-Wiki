@@ -1,5 +1,11 @@
 # Japan Culture Week — current planning scope
 
+## 2026-12-08 English-only v9 complete private review film
+
+The user authorized production from the accepted storyboard. A complete private review film is available: 142.667 seconds, 1280×720 at 24fps, with 80 short picture shots. Every generated source is used once at native speed for at most four seconds, including its combined audio/video interval. English dialogue, romanized Japanese ritual calls and small classroom sushi portions remain; no Chinese appears in the film or branding.
+
+The edit connects actions and reactions, uses continuous audio across picture cuts, and includes cleanup, handwashing and a family food interaction. Source/frame sampling, selected action sequences, subtitle timing, source-use accounting and full-file decoding were checked. These do not constitute continuous human audiovisual review: voice quality, lipsync, natural motion, pacing and interest remain unaccepted. This is a review version, not user final approval or publication. Complete teaching content, media, prompts and rejection evidence remain private.
+
 ## 2026-12-08 English-only story approved; storyboard planned
 
 The user approved the English version and requested storyboards without video generation. The private plan has 77 unique picture shots, estimated at 191.50 seconds excluding the brand ending. Generated source use is capped at four seconds, with shorter action inserts and separate continuous voice sources. No Chinese narration, explanations or subtitles belong in the film; Chinese production notes remain permitted. Timing is provisional; long narration must be split into additional unique sources at natural speed. Actual motion and audiovisual continuity are untested. No media was generated.
