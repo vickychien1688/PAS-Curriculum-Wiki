@@ -1,5 +1,11 @@
 # Japan Culture Week — current planning scope
 
+## 2026-12-08 review rejected; real-event research before story rewrite
+
+The user rejected the review film for stiffness, poor flow and lack of interest, and questioned the story content. Further media production is paused. Three nursery/news YouTube references were verified and sampled for children's reactions, with source descriptions distinguished from directly inspected frames. Official cultural references were also checked.
+
+The next step is a complete story rewrite for review before deciding on further video production. Preserve Starter/Level One scope, established characters and wardrobe, small classroom sushi portions, natural bean-scattering continuity and the four-second maximum per generated source. Children's reactions may inform the fictional scene; courage/cooperation is a nursery teaching interpretation, while the cultural framing remains driving out misfortune, inviting good fortune and wishing for health. The new story is not yet written or approved. Detailed research, rejection records and exploratory production files remain private. Nothing has been published.
+
 2026-12-08: [Setsubun teaching video — complete private review version](japan-setsubun-video-planning.md). Production was authorized and the 2:03 review video is ready. Every generated source is used once for at most four seconds. Continuous audiovisual review and user acceptance remain pending; no publication occurred. Full production assets remain private.
 
 2026-12-03: [Setsubun teaching video — four static storyboard sheets generated](japan-setsubun-video-planning.md). The approved story now has a private visual overview; the 49-shot plan and four-second source limit remain. Bean landing positions still need precise continuity correction before production. Visual review is pending; no new video or audio was generated.

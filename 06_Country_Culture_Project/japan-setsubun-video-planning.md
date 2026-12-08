@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-08 review rejected; real-event research before story rewrite
+
+The user rejected the review film for stiffness, poor flow and lack of interest, and questioned the story content. Further media production is paused. Three nursery/news YouTube references were verified and sampled for children's reactions, with source descriptions distinguished from directly inspected frames. Official cultural references were also checked.
+
+The next step is a complete story rewrite for review before deciding on further video production. Preserve Starter/Level One scope, established characters and wardrobe, small classroom sushi portions, natural bean-scattering continuity and the four-second maximum per generated source. Children's reactions may inform the fictional scene; courage/cooperation is a nursery teaching interpretation, while the cultural framing remains driving out misfortune, inviting good fortune and wishing for health. The new story is not yet written or approved. Detailed research, rejection records and exploratory production files remain private. Nothing has been published.
+
 ## 2026-12-08 full private review video produced
 
 The user authorized production of the accepted story. A complete private review video is now available: 122.959 seconds at 1280×720 and 24fps, including the existing brand ending. The story uses 50 unique picture sources and 11 distinct continuous voice carriers. Each generated source is used once at native speed for at most four seconds, without replay, freezing or slow motion. Approved cultural framing and the small classroom sushi portions remain unchanged.
