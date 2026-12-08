@@ -1,5 +1,9 @@
 # Japan Culture Week — current planning scope
 
+## 2026-12-09 Daruma-only trial authorized; action tests rejected
+
+The latest authorization covers only the Daruma Otoshi trial, not the rest of the film. A handover and three impact attempts were generated. All impacts failed physical continuity: whole-tower collapse, head morphing, or duplicate mallet with unnatural block bouncing. Generation has stopped. A private diagnostic preview is not an accepted trial or finished scene. Source use is capped at four seconds at native speed; the film remains English-only. Full scene continuity and audiovisual acceptance remain unresolved; no publication.
+
 ## 2026-12-09 simplified script approved; continuity storyboard pending review
 
 The user approved the five-scene simplified Starter/Level One story. A private 36-shot storyboard estimates 117.0 story seconds plus a three-second English brand endcard. Daruma Otoshi, small sushi portions and a brief Setsubun meaning remain; the longer winter-culture and whole-ehomaki teaching sections are removed. Every source is capped at four seconds, with explicit action/reaction, prop-state and food-bite continuity. Timing and audiovisual quality are unverified. The user explicitly prohibited video generation at this stage; no new media was created.
