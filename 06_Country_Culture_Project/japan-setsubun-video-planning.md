@@ -1,5 +1,11 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-08 full private review video produced
+
+The user authorized production of the accepted story. A complete private review video is now available: 122.959 seconds at 1280×720 and 24fps, including the existing brand ending. The story uses 50 unique picture sources and 11 distinct continuous voice carriers. Each generated source is used once at native speed for at most four seconds, without replay, freezing or slow motion. Approved cultural framing and the small classroom sushi portions remain unchanged.
+
+The production includes revised hand action, reaction, exit and food-continuity shots. All 49 approved dialogue units match the subtitle sequence. Source samples, final shot samples, cut boundaries, selected action frames, file decoding and source-duration accounting were checked. Transcription and frame inspection do not constitute continuous human audiovisual verification: voice quality, lipsync, pacing and interest still await review. This is a review version, not final user acceptance or publication. Full teaching content, media, scripts, prompts, editing files and rejection evidence remain private.
+
 ## 2026-12-03 static visual storyboard generated
 
 In response to the image-storyboard clarification, the user authorized generation. Four private static sheets now summarize the approved story in 24 panels while the underlying 49-shot plan remains unchanged. No video or audio was generated. The established cast, wardrobe, cultural scope and small sushi portions are retained.

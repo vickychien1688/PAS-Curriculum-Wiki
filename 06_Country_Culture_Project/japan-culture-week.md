@@ -1,5 +1,7 @@
 # Japan Culture Week — current planning scope
 
+2026-12-08: [Setsubun teaching video — complete private review version](japan-setsubun-video-planning.md). Production was authorized and the 2:03 review video is ready. Every generated source is used once for at most four seconds. Continuous audiovisual review and user acceptance remain pending; no publication occurred. Full production assets remain private.
+
 2026-12-03: [Setsubun teaching video — four static storyboard sheets generated](japan-setsubun-video-planning.md). The approved story now has a private visual overview; the 49-shot plan and four-second source limit remain. Bean landing positions still need precise continuity correction before production. Visual review is pending; no new video or audio was generated.
 
 ## 2026-11-10 — Five video-led themes
