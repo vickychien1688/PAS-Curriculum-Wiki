@@ -1,5 +1,9 @@
 # Japan Culture Week — current planning scope
 
+## 2026-12-09 simplified script approved; continuity storyboard pending review
+
+The user approved the five-scene simplified Starter/Level One story. A private 36-shot storyboard estimates 117.0 story seconds plus a three-second English brand endcard. Daruma Otoshi, small sushi portions and a brief Setsubun meaning remain; the longer winter-culture and whole-ehomaki teaching sections are removed. Every source is capped at four seconds, with explicit action/reaction, prop-state and food-bite continuity. Timing and audiovisual quality are unverified. The user explicitly prohibited video generation at this stage; no new media was created.
+
 ## 2026-12-09 revised script with traditional games pending review
 
 A complete private Starter/Level One script now incorporates Daruma Otoshi through turn-taking and visible game outcomes, winter-festival and New Year context, and small sushi portions. Winter activities, New Year games and Setsubun ritual are distinguished. The user explicitly requested script review before media generation. No new images, voices or videos were produced; v9 remains rejected for poor continuity. English-only film and the four-second generated-source cap remain.
