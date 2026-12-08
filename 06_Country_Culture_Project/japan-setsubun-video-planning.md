@@ -1,5 +1,9 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-08 v9 review rejected for poor continuity
+
+The user rejected review01 as very choppy. Timeline inspection found 80 shots across 139.667 story seconds, with 52 shots shorter than two seconds. Sampled adjacent frames also reveal pose/prop-state resets. Revision must establish connected action and reaction states, reduce repetitive setups and verify continuous audiovisual flow. The four-second source cap and English-only requirement remain; no replacement film has been produced or approved.
+
 ## 2026-12-08 English-only v9 complete private review film
 
 The user authorized production from the accepted storyboard. A complete private review film is available: 142.667 seconds, 1280×720 at 24fps, with 80 short picture shots. Every generated source is used once at native speed for at most four seconds, including its combined audio/video interval. English dialogue, romanized Japanese ritual calls and small classroom sushi portions remain; no Chinese appears in the film or branding.
