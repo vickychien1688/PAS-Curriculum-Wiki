@@ -1,5 +1,9 @@
 # Japan Culture Week — current planning scope
 
+## 2026-12-08 English-only story approved; storyboard planned
+
+The user approved the English version and requested storyboards without video generation. The private plan has 77 unique picture shots, estimated at 191.50 seconds excluding the brand ending. Generated source use is capped at four seconds, with shorter action inserts and separate continuous voice sources. No Chinese narration, explanations or subtitles belong in the film; Chinese production notes remain permitted. Timing is provisional; long narration must be split into additional unique sources at natural speed. Actual motion and audiovisual continuity are untested. No media was generated.
+
 ## 2026-12-08 complete replacement story pending review
 
 A complete replacement Starter/Level One story has been drafted from observed reactions in real Setsubun events. It retains cultural meaning and small classroom sushi portions, and proposes an adult oni performer while the grandmother supports the children. Story and cast adjustment await review. No new storyboard, images, audio or video were produced. Full script remains private; the four-second source-use limit remains.
