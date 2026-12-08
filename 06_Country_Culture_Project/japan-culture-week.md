@@ -1,5 +1,9 @@
 # Japan Culture Week — current planning scope
 
+## 2026-12-09 revised script with traditional games pending review
+
+A complete private Starter/Level One script now incorporates Daruma Otoshi through turn-taking and visible game outcomes, winter-festival and New Year context, and small sushi portions. Winter activities, New Year games and Setsubun ritual are distinguished. The user explicitly requested script review before media generation. No new images, voices or videos were produced; v9 remains rejected for poor continuity. English-only film and the four-second generated-source cap remain.
+
 ## 2026-12-08 v9 review rejected for poor continuity
 
 The user rejected review01 as very choppy. Timeline inspection found 80 shots across 139.667 story seconds, with 52 shots shorter than two seconds. Sampled adjacent frames also reveal pose/prop-state resets. Revision must establish connected action and reaction states, reduce repetitive setups and verify continuous audiovisual flow. The four-second source cap and English-only requirement remain; no replacement film has been produced or approved.
