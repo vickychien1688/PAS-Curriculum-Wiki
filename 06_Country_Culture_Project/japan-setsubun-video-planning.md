@@ -1,5 +1,9 @@
 # Japan Journey — Setsubun teaching video planning
 
+## 2026-12-08 complete replacement story pending review
+
+A complete replacement Starter/Level One story has been drafted from observed reactions in real Setsubun events. It retains cultural meaning and small classroom sushi portions, and proposes an adult oni performer while the grandmother supports the children. Story and cast adjustment await review. No new storyboard, images, audio or video were produced. Full script remains private; the four-second source-use limit remains.
+
 ## 2026-12-08 review rejected; real-event research before story rewrite
 
 The user rejected the review film for stiffness, poor flow and lack of interest, and questioned the story content. Further media production is paused. Three nursery/news YouTube references were verified and sampled for children's reactions, with source descriptions distinguished from directly inspected frames. Official cultural references were also checked.
